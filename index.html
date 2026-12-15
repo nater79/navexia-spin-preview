@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Navexia | Software, AI and contract fulfillment</title>
+<link rel="icon" href="assets/favicon-32x32.png">
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a href="./"><img src="assets/logo-light.png" alt="Navexia" width="182" height="22"></a>
+<nav><a href="#match">Capabilities</a><a href="#delivery">How we deliver</a><a href="#supply">Fulfillment</a><a href="#government">Government</a></nav>
+<a class="outline" href="#contact">Contact us <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+</div></header>
+<main id="main">
+<div class="hero">
+<canvas aria-hidden="true"></canvas>
+<div class="wrap">
+<div><h1>Software and AI<br>for <span>agency teams.</span></h1>
+<p>Navexia builds custom software, connects AI to existing systems and automates document review. We can also source supplies and track delivery.</p>
+<a class="cta" href="#match">Match your needs <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v19M4 13l8 8 8-8"/></svg></a>
+<a class="secondary" href="#supply">Explore fulfillment</a></div>
+<div class="console">
+<div class="toolbar"><strong>Operations console</strong><button hidden id="flowToggle"></button></div>
+<div class="meta">Intake / SYN-024 <span>Synthetic data</span></div>
+<ol>
+<li><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg><div>Request<small>Quote for office chairs</small></div></li>
+<li><svg viewBox="0 0 24 24"><path d="M4 5h16M4 11h10M4 17h6M18 12v10M13 17h10"/></svg><div>AI draft<small>Ask for the delivery address</small></div></li>
+<li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M7 12l4 4 6-8"/></svg><div>Human approval<small>Buyer liaison approves reply</small></div></li>
+<li><svg viewBox="0 0 24 24"><path d="M3 10l18-7-7 18-3-8zM11 13 21 3"/></svg><div>Delivery<small>Reply sent to requester</small></div></li>
+</ol>
+</div>
+</div></div>
+<div class="facts"><div class="wrap">
+<strong>SBA-certified SDVOSB</strong><span>Registered in SAM.gov</span><span>UEI <code>HBH1ADXNSF26</code></span><span>CAGE <code>18VB5</code></span>
+</div></div>
+<section id="match" class="paper"><div class="wrap">
+<h2>Capability matcher</h2>
+<p>Choose a need to see what we can deliver and which NAICS codes may apply.</p>
+<div class="split">
+<div id="choices" role="group" aria-label="What do you need?"></div>
+<div id="result" tabindex="-1" aria-live="polite" aria-atomic="true">
+<article data-codes="541511 518210"><h3>Software or website</h3><b>Custom development</b><p>We build internal tools, web applications and accessible websites to WCAG 2.1 AA.</p><b>Handoff</b><p>Deployed software, source code in your repository and setup instructions.</p>
+<div class="sample"><div class="meta">Website release checklist<span>Synthetic data</span></div>
+<dl><dt>Keyboard navigation</dt><dd>Passed</dd><dt>Contact form</dt><dd>Ready for review</dd></dl></div></article>
+<article data-codes="541512 541511 541519"><h3>AI assistant</h3><b>AI integration</b><p>An assistant inside your request inbox can summarize messages and draft next steps for approval.</p><b>Handoff</b><p>A working connector, test plan and written guide for staff.</p>
+<div class="sample"><div class="meta">Inbox assistant<span>Synthetic data</span></div>
+<dl><dt>Summary</dt><dd>Delivery date missing</dd><dt>Draft reply</dt><dd>When do you need the order?</dd></dl></div></article>
+<article data-codes="541511 518210"><h3>Document review</h3><b>Document intelligence</b><p>A review tool extracts fields, checks requirements and links each gap to the source document.</p><b>Handoff</b><p>Extraction rules, review interface and accuracy test results.</p>
+<div class="sample"><div class="meta">Packet checklist<span>Synthetic data</span></div>
+<dl><dt>Item list · page 2</dt><dd>Present</dd><dt>Signature · page 3</dt><dd>Missing — review required</dd></dl></div></article>
+<article data-codes="541512 541511"><h3>Workflow automation</h3><b>Automated routing</b><p>We map intake, route requests and schedule reminders while keeping decisions with people.</p><b>Handoff</b><p>A process map, tested automation and change log.</p>
+<div class="sample"><div class="meta">Routing log<span>Synthetic data</span></div>
+<dl><dt>Request type</dt><dd>Equipment replacement</dd><dt>Next stop</dt><dd>Supervisor approval</dd></dl></div></article>
+<article data-codes="423840 423430 424120 425120"><h3>Supply or wholesale sourcing</h3><b>Item sourcing</b><p>We can compare quotes from manufacturers and authorized distributors against your item specifications.</p><b>Handoff</b><p>Supplier comparison, order record and delivery status. Codes vary by item.</p>
+<div class="sample"><div class="meta">Quote tracker / Office chairs<span>Synthetic data</span></div>
+<dl><dt>Quote A</dt><dd>Meets specifications</dd><dt>Quote B</dt><dd>Substitution needs review</dd></dl></div></article>
+<article data-codes="561410 541611"><h3>Administrative or document services</h3><b>Administrative support</b><p>We can organize case records, prepare documents and check packets against your requirements.</p><b>Handoff</b><p>Prepared files, a checklist and an open-items report.</p>
+<div class="sample"><div class="meta">Document register<span>Synthetic data</span></div>
+<dl><dt>Cover letter</dt><dd>Filed</dd><dt>Attachment list</dt><dd>Awaiting corrections</dd></dl></div></article>
+<article data-codes="339950"><h3>Signs</h3><b>Sign production coordination</b><p>We can coordinate sign sourcing and production against approved specifications.</p><b>Handoff</b><p>Confirmed specifications, supplier documentation and delivery records.</p>
+<div class="sample"><div class="meta">Sign proof<span>Synthetic data</span></div>
+<dl><dt>Panel</dt><dd>Matte aluminum</dd><dt>Lettering</dt><dd>Awaiting approval</dd></dl></div></article>
+</div></div>
+<p>We also offer responsible AI workshops with written usage guides, plus monthly monitoring, maintenance and support.</p>
+</div></section>
+<section id="delivery"><div class="wrap"><div class="toolbar"><h2>How we deliver</h2><button hidden id="stepToggle"></button></div>
+<div id="steps" role="group" aria-label="Delivery stages"></div>
+<div id="stage" aria-live="polite">
+<p data-step="Written scope">We agree on inputs, deliverables and acceptance criteria. Before committing, we review security, privacy, accessibility, contract clauses and data rights.</p>
+<p data-step="Prototype">We build a working example using synthetic or authorized data. Government information stays out of unapproved AI tools.</p>
+<p data-step="Human review">A person checks each output against the written requirements and approves it or sends it back for correction.</p>
+<p data-step="Documented handoff">We walk your team through the finished work and transfer the agreed files, records and operating instructions.</p>
+</div></div></section>
+<section id="supply" class="paper"><div class="wrap split">
+<div><h2>Technology that supports fulfillment</h2>
+<p>We can source industrial supplies, hardware, furniture, IT equipment and office goods. We confirm availability, supplier qualifications and lead times before quoting.</p>
+<a class="cta" href="#result" id="sourceExample" hidden>See a sourcing example</a></div>
+<dl><dt>Quote to delivery</dt><dd>Compare supplier pricing and terms, check quote packets against requirements and track each order through delivery.</dd>
+<dt>Inventory records</dt><dd>Match receiving records to order lines and update inventory from your own systems.</dd>
+<dt>Exceptions queue</dt><dd>Route shortages, missing documents and proposed substitutions to a person for review.</dd></dl>
+</div></section>
+<section id="government" class="paper"><div class="wrap split">
+<div><h2>Government contracting</h2>
+<p>Navexia LLC is a Missouri Service-Disabled Veteran-Owned Small Business.</p>
+<p>Navexia LLC is 100% owned and controlled by Nathan Reynolds, Managing Member.</p>
+<p>We are new to the federal market. We have no government contracts or completed client engagements to date.</p></div>
+<div><h3>NAICS classifications</h3>
+<p><strong>SAM update pending.</strong> Submitted primary 541511. Prior primary 423840. These 18 codes reflect the proposed profile. Verify the active record before award.</p>
+<details><summary>Technology &amp; AI</summary>
+<div class="code" id="n541511"><code>541511</code> Custom Computer Programming Services</div>
+<div class="code" id="n541512"><code>541512</code> Computer Systems Design Services</div>
+<div class="code" id="n541519"><code>541519</code> Other Computer Related Services</div>
+<div class="code" id="n518210"><code>518210</code> Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services</div>
+<div class="code" id="n561410"><code>561410</code> Document Preparation Services</div>
+</details>
+<details><summary>Consulting</summary>
+<div class="code" id="n541611"><code>541611</code> Administrative Management and General Management Consulting Services</div>
+</details>
+<details><summary>Supply &amp; wholesale</summary>
+<div class="code" id="n423840"><code>423840</code> Industrial Supplies Merchant Wholesalers</div>
+<div class="code" id="n423430"><code>423430</code> Computer and Computer Peripheral Equipment and Software Merchant Wholesalers</div>
+<div class="code" id="n423210"><code>423210</code> Furniture Merchant Wholesalers</div>
+<div class="code" id="n423450"><code>423450</code> Medical, Dental, and Hospital Equipment and Supplies Merchant Wholesalers</div>
+<div class="code" id="n423710"><code>423710</code> Hardware Merchant Wholesalers</div>
+<div class="code" id="n423990"><code>423990</code> Other Miscellaneous Durable Goods Merchant Wholesalers</div>
+<div class="code" id="n424120"><code>424120</code> Stationery and Office Supplies Merchant Wholesalers</div>
+<div class="code" id="n424350"><code>424350</code> Clothing and Clothing Accessories Merchant Wholesalers</div>
+<div class="code" id="n424690"><code>424690</code> Other Chemical and Allied Products Merchant Wholesalers</div>
+<div class="code" id="n424990"><code>424990</code> Other Miscellaneous Nondurable Goods Merchant Wholesalers</div>
+<div class="code" id="n425120"><code>425120</code> Wholesale Trade Agents and Brokers</div>
+</details>
+<details><summary>Manufacturing</summary>
+<div class="code" id="n339950"><code>339950</code> Sign Manufacturing</div>
+</details>
+</div></div></section>
+<section id="contact"><div class="wrap split"><div><h2>Discuss your scope</h2><p>Tell us what you need built or sourced, when you need it and how you’ll evaluate the work.</p></div>
+<div><a href="mailto:navexiateam@gmail.com">navexiateam@gmail.com</a><br><a href="tel:+14174594209">417-459-4209</a><br><a class="cta" href="mailto:navexiateam@gmail.com">Email Navexia</a></div></div></section>
+</main>
+<footer class="wrap">Navexia LLC · Intelligence with Purpose.
+<p>Navexia LLC is a private company. It is not a government agency and is not endorsed by or affiliated with any government agency.</p></footer>
+</body></html>
